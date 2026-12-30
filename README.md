@@ -5,7 +5,7 @@ the **same agent** four times, with the **same model** and the **same business t
 the build spectrum, and measures what changes: code, what the model sees, tokens, cost, and control.
 
 ```
-more control, more work                              more done for you, less control
+more control                                                       more done for you
 ──────────────────────────────────────────────────────────────────────────────────►
 from scratch  →  parts library  →  agent framework  →  harness framework  →  finished harness
 (plain code)     p1: LangChain     p2: LangGraph       p3: Deep Agents        p4: OpenCode
