@@ -15,6 +15,8 @@ from scratch  →  parts library  →  agent framework  →  harness framework  
 
 The question that places each one: **who owns the loop?**
 
+**Read the write-up:** [Who Owns the Loop? Building the Same AI Agent Four Ways](https://drbrahman.com/who-owns-the-loop-building-the-same-ai-agent-four-ways/)
+
 ## The task
 
 Audit 12 sales orders (`workspace/orders.csv`) against a discount policy (`workspace/discount_policy.md`).
